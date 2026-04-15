@@ -1,0 +1,3340 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:sans-serif;
+    list-style: none;
+}
+html{
+    scroll-behavior: smooth;
+}
+button{
+    cursor: pointer;
+}
+#Toggle-bar{
+    height: 680px;
+    width: 100%;
+    background-color: black;
+    position: fixed;
+    z-index: 4;
+    padding: 0px 15px 0px 15px;
+    flex-direction: column;
+    display: none;
+}
+#Toggle-bar .Bars{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    font-size: 22px;
+    color: white;
+}
+.links-of-bar{
+    height: 610px;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.links-of-bar li{
+    height: 45px;
+    width: 100%;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+.links-of-bar li:active{
+    background-color: #daeff0;
+    transition: all 0.8s ease-in-out;
+
+}
+.links-of-bar li a{
+    color: black;
+    text-decoration: none;
+   font-weight: bold;
+}
+.Navigation-bar{
+    height: 94px;
+    width: 100%;
+    background-color: #103c63;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 10px 0px 15px ;
+    align-items: center;
+    position: fixed;
+    z-index: 2;
+    opacity: 0.9;
+}
+.Nav-div-1{
+    height: 94px;
+    width: 311.9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    gap: 8px;
+    color: white;
+    cursor: pointer;
+}
+.Nav-div-1 img{
+    height: 90px;
+    width: 90px;
+}
+.Nav-div-2{
+    height: 42.5px;
+    width: 715px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.Nav-div-2 a{
+    text-decoration: none;
+    font-size: 14px;
+    font-weight:bolder;
+    color: white;
+}
+.Nav-div-3{
+    height: 42.5px;
+    width: 115px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.Icon{
+    height: 34px;
+    width: 34px;
+    border-radius: 50%;
+    background-color: #c0f5f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #c0f5f7;
+    -webkit-text-stroke:1px black;
+}
+.Icon:hover{
+    background-color: rgb(67, 174, 217);
+    color:rgb(67, 174, 217) ;
+    cursor: pointer;
+}
+.Toggle{
+    height: 34px;
+    width: 34px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: white;
+    display: none;
+}
+/* Complete Navigation Bar */
+
+/* -----------------------Start Slide -----------------------*/
+
+.Container-of-slide{
+    height: 900px;
+    width: 100%;
+    background-image: url(slide.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+}
+.Container-of-slide .Mateial{
+    height: 724.68px;
+    width: 1320px;
+    color: white;
+    font-size: 40px;
+    display: flex;
+    position: absolute;
+    margin-top: 100px;
+}
+.Container-of-slide .Opacity{
+    height: 900px;
+    width: 100%;
+    background-color: black;
+    opacity: 0.6;
+    display: flex;
+    justify-content: center;
+}
+/* --------Container First Box--- */
+.Container-of-slide .Mateial .Title{
+    height: 724.68px;
+    width: 470px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 13px;
+}
+.Container-of-slide .Mateial .Title b{
+    font-size: 40px;
+    color: white;
+    text-shadow: 3px 3px 2px black;
+    margin-top: 50px;
+}
+.Container-of-slide .Mateial .Title span{
+    font-size: 45px;
+    color: #c0f5f7;
+    line-height: 30px;
+    font-family: Calibri Light;
+    text-shadow: 3px 3px 2px black;
+}
+.Container-of-slide .Mateial .Title p{
+    font-size: 18.5px;
+    margin-top: 50px;
+    font-family: calibri light;
+    line-height: 26px;
+}
+.Container-of-slide .Mateial .Title button{
+    height: 57.6px;
+    width: 168.04px;
+    background-color: #093b6a;
+    color: white;
+    font-size: 15px;
+    border-radius: 50px;
+    border: 1px solid #093b6a;
+    margin-top: 25px;
+}
+.Container-of-slide .Mateial .Title button:hover{
+    background-color: #2c7ac4;
+    cursor: pointer;
+}
+.Container-of-slide .Mateial .Title .logos{
+    height: 35px;
+    width: 160px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+}
+.Container-of-slide .Mateial .Title .logos .logo{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    background-color: #c0f5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-size: 18px;
+}
+.Container-of-slide .Mateial .Title .logos .logo:hover{
+    background-color: rgb(67, 174, 217);
+    cursor: pointer;
+}
+/* ------Container Second Box--------- */
+.Container-of-slide .Mateial .Images{
+    height: 724.68px;
+    width: 850px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-top: 100px;
+}
+.Container-of-slide .Mateial .Images .Pic{
+    height: 184.23px;
+    width: 253.33px;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+    transition: all 0.6s ease-in-out;
+}
+.Container-of-slide .Mateial .Images .Pic img{
+    height: 184.23px;
+    width: 253.33px;
+    transition: all ease-in-out 0.3s;
+    border-radius: 20px;
+}
+.Container-of-slide .Mateial .Images .Pic:hover img{
+    transform: scale(1.2);
+}
+.Container-of-slide .Mateial .Images .Pic .Opacity{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    opacity: 0.5;
+    border-radius: 20px;
+    position:absolute;
+    display: none;
+}
+/* -----------opacity Absolute--------------- */
+.Container-of-slide .Mateial .Images .Pic .abs{
+    height: 184.23px;
+    width: 100%;
+    border-radius: 20px;
+    padding: 0px 0px 0px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    display: none;
+    position: absolute;
+}
+.Container-of-slide .Mateial .Images .Pic .abs h4{
+    font-size: 18px;
+    margin-top: 15px;
+}
+.Container-of-slide .Mateial .Images .Pic .abs .p{
+    font-size: 13px;
+    margin-top: 10px;
+    color: gray;
+}
+.Container-of-slide .Mateial .Images .Pic .abs i{
+    font-size: 20px;
+    margin-top: 12px;
+}
+.Container-of-slide .Mateial .Images .Pic .abs i:hover{
+    cursor: pointer;
+    color: #daeff0;
+    transition: 0.2s;
+}
+.Container-of-slide .Mateial .Images .Pic:hover .Opacity{
+  display: flex;
+  transition: all 0.2s ease-in-out;
+}
+.Container-of-slide .Mateial .Images .Pic:hover .abs{
+    display: flex;
+    transition: all 0.2s ease-in-out;
+}
+.Container-of-slide .Mateial .Images #img-9{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 170px;
+    width: 253.33px;
+    gap: 5px;
+    flex-wrap: wrap;
+    text-shadow: 2px 2px 2px black;
+    padding: 50px 0px 50px 0px ;
+}
+.Container-of-slide .Mateial .Images #img-9 p{
+   font-size: 28px;
+   font-family:Calibri Light;
+}
+.Container-of-slide .Mateial .Images #img-9 b{
+    font-size: 28px;
+ }
+ .Container-of-slide .Mateial .Images #img-9:hover{
+    color: yellow;
+    transition: all ease-in-out 0.6s;
+ } 
+ .scroll{
+    height: 1500px;
+    width: 100%;
+ }
+ /* ---------------------Complete Slider Box--------------------- */
+
+ .Cards-container{
+    height: 1400px;
+    width: 100%;
+    background-color: #e2e3e5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ }
+
+ .Cards-container .Heading{
+    height: 94px;
+    width: 1290px;
+    display: flex;
+    justify-content:center;
+    align-items: end;
+    font-size: 36px;
+    font-weight: 700;
+ }
+ .Cards-container .Cards{
+    height: 1100px;
+    width: 1290px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 80px;
+ }
+ .Cards-container .Cards .Card{
+    height: 500px;
+    width: 298.4px;
+    background-color: white;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    border-radius: 5px 5px 20px 20px;
+ }
+ .Cards-container .Cards #Card-7 a{
+    font-size: 19px;
+ }
+ .Cards-container .Cards .Card .Img{
+    height: 250px;
+    width: 100%;
+    border-radius: 5px 5px 0px 0px;
+    overflow: hidden;
+ }
+ .Cards-container .Cards .Card .Img img{
+    width: 100%;
+    height: 100%;
+ }
+ .Card-body{
+    height: 235px;
+    width: 100%;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+ }
+ .Card-body p{
+    font-size: 18.4px;
+    color: #212529;
+ }
+ .Card-body a{
+    text-decoration: none;
+    color: #093b6a;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 30px;
+    margin-top: 8px;
+ }
+ .Cards-container .Cards-button{
+    height: 160px;
+    width: 1290px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+.Cards-container .Cards-button button{
+    height: 47.6px;
+    width: 273.1px;
+    background-color: #093b6a;
+    border: none;
+    border-radius: 50px;
+    font-size: 17px;
+    color: white;
+}
+.Cards-container .Cards-button button:hover{
+    background-color: blue;
+    transition: 2s;
+}
+/* ---------------Complete Cards Box------------------ */
+.Adver{
+    height: 452.4px;
+    width: 100%;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.Adver .Ads{
+    height: 279.6px;
+    width: 220.8px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    border-radius: 30px;
+    padding: 58px 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+.Adver .Ads #I{
+    font-size: 45px;
+}
+.Adver .Ads span{
+    font-size: 24px;
+    font-family: Calibri Light;
+    margin-top: 15px;
+}
+.Adver .Ads b{
+    font-size: 23px;
+}
+.Adver .Ads a{
+    text-decoration: none;
+    color: #daeff0;
+    font-size: 14px;
+    margin-top: 15px;
+}
+.Adver #Ads-2 a{
+    color: black;
+}
+.Adver #Ads-1{
+    background-color: #093b6a;
+}
+.Adver #Ads-2{
+    height: 308.4px;
+    width: 220.8px;
+    background-color: #ffc107;
+    color: black;
+}
+.Adver #Ads-3{
+    background-color:#6c757d;
+}
+.Adver #Ads-4{
+    background-color: #dc3645;
+}
+.Adver #Ads-5{
+    height: 265.2px;
+    width: 220.8px;
+    background-color: #198754;
+}
+.Adver #Ads-5 b{
+    font-size: 18px;
+}
+/* -----------------Complete Ads---------------- */
+
+.Sec-container-slide{
+        height: 1028.4px;
+        width: 100%;
+        background-image: url(Park.jpg);
+        background-attachment: fixed;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+}
+.Sec-container-slide .Opacity{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    opacity: 0.6;
+    display: flex;
+}
+.Sec-container-slide .Row{
+    height: 874.4px;
+    width: 1320px;
+    display: flex;
+    position: absolute;
+}
+.Sec-container-slide .Row .Admisstion{
+    height: 100%;
+    width: 879.99px;
+    display: flex;
+    flex-direction: column;
+}
+.Sec-container-slide .Row .Admisstion .Heading{
+    height: 94px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 36px;
+}
+.Sec-container-slide .Row .Admisstion .Boxes {
+    height: 730px;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+}
+.Sec-container-slide .Row .Admisstion .Boxes .Box{
+    height: 339.4px;
+    width: 263.33px;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px 5px 50px 5px;
+}
+.Sec-container-slide .Row .Admisstion .Boxes .Box i{
+    font-size: 48px;
+    color: rgb(160, 215, 237);
+}
+.Sec-container-slide .Row .Admisstion .Boxes .Box a{
+    text-decoration: none;
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+}
+.Sec-container-slide .Row .Admisstion .Boxes .Box p{
+    font-size:14px;
+    color: white;
+    text-align: center;
+    margin: 0px 30px 0px 30px;
+    line-height: 25px;
+}
+.Sec-container-slide .Row .Admisstion .Boxes .Box button{
+    height: 37.6px;
+    width: 100.11px;
+    background-color: #c0f5f7;
+    border: none;
+    font-size: 14px;
+    border-radius: 50px;
+}
+.Sec-container-slide .Row .Admisstion .Boxes .Box button:hover{
+    background-color: rgb(86, 174, 209);
+    transition: all ease-in-out 0.3s;
+}
+.Sec-container-slide .Row .Admisstion .Boxes .Box:hover{
+    border: 1px solid white;
+    transition: all ease-in-out 0.5s;
+}
+.Sec-container-slide .Row .Admisstion .Button{
+    height: 58px;
+    width: 100%;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+}
+.Sec-container-slide .Row .Admisstion .Button button{
+    height: 47.6px;
+    width: 293.39px;
+    background-color: #c0f5f7;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+}
+.Sec-container-slide .Row .Admisstion .Button button:hover{
+    background-color: rgb(86, 174, 209);
+    transition: all ease-in-out 0.5s;
+}
+/* ---Complete Box----- */
+
+.Sec-container-slide .Row .Profile{
+    height: 100%;
+    width: 439.99px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Sec-container-slide .Row .Profile .Pro{
+    height: 792.53px;
+    width: 409.99px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+}
+.Sec-container-slide .Row .Profile .Pro img{
+    height: 464.93px;
+    width: 100%;
+    border-radius: 20px 20px 20px 20px;
+}
+.Sec-container-slide .Row .Profile .Pro .Peragraph{
+    height: 100%;
+    width: 100%;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.Sec-container-slide .Row .Profile .Pro .Peragraph h3{
+    font-size: 24px;
+    text-align: center;
+}
+.Sec-container-slide .Row .Profile .Pro .Peragraph h4{
+    font-size: 16px;
+    margin-top: 5px;
+    color: #212529bf;
+}
+.Sec-container-slide .Row .Profile .Pro .Peragraph p{
+    font-size: 18.4px;
+    text-align: center;
+    margin-top: 18px;
+    color: #212529bf;
+}
+.Sec-container-slide .Row .Profile .Pro .Peragraph button{
+    height: 41.6px;
+    width: 120.04px;
+    background-color: #093b6a;
+    margin-top: 18px;
+    color: white;
+    border-radius: 50px;
+    font-weight: bolder;
+    border: none;
+}
+.Sec-container-slide .Row .Profile .Pro .Peragraph button:hover{
+    background-color: #2c7ac4;
+    transition: all ease-in-out 0.2s;
+}
+/* -------------Complete Second Slide--------- */
+.Slide{
+    height: 783.81px;
+    width: 100%;
+    margin-top: 80px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+.Slide .Title{
+    height: 94px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: 700;
+}
+.Slide .Boxes{
+    height: 593.91px;
+    width: 1320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.Slide .Boxes .Tow-buttons{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.Slide .Boxes .Tow-buttons .Button{
+    width: 51.75px;
+    height: 45px;
+    border-radius: 50px;
+    box-shadow: 0 0.6rem 1rem rgba(0, 0, 0, 0.15) !important;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 25px;
+}
+.Slide .Boxes .Tow-buttons .Button:active{
+    transform: scale(0.9);
+    transition: all 1s ease-in;
+}
+.Slide .Boxes .Tow-buttons #btn-2:hover i{
+  margin-left: 5px;
+}
+.Slide .Boxes .Tow-buttons #btn-1:hover i{
+    margin-right: 5px;
+}
+.Slide .Boxes .Slider{
+    height: 493.91px;
+    width: 100%;
+    overflow: hidden;
+}
+.Slide .Boxes .Slider figure{
+    height: 100%;
+    width: 170%;
+    display: flex;
+    margin-left: 10px;
+    justify-content: space-between;
+    align-items: center;
+    animation: slider 13s infinite;
+}
+.Slide .Boxes .Slider figure .Boxxx{
+    height: 434.31px;
+    width: 293px;
+    background-color:white;
+    border-radius: 20px 20px 3px 3px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0.6rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+.Slide .Boxes .Slider figure #Box-1{
+    height: 390px;
+}
+.Slide .Boxes .Slider figure #Box-2,.Slide .Boxes .Slider figure #Box-5{
+    height: 420px;
+}
+.Slide .Boxes .Slider figure #Box-3,.Slide .Boxes .Slider figure #Box-4{
+    height: 470px;
+}
+.Slide .Boxes .Slider figure #Box-7{
+    height:480px;
+}
+@keyframes slider {
+    14.28%{margin-left: -300px;}
+    28.56%{margin-left: -630px;}
+    42.84%{margin-left:-950px ;}
+    57.12%{margin-left:0px ;}
+    71.4%{margin-left:0px ;}
+    85.68%{margin-left:0px ;}
+    99.96%{margin-left:0px ;}
+}
+.Butt{
+    height: 98px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Butt button{
+    height: 47.8px;
+    width: 199.05px;
+    border-radius: 50px;
+    background-color: #093b6a;
+    border: none;
+    font-size: 19px;
+    color: white;
+}
+.Butt button:hover{
+    background-color:#2c7ac4;
+    transition: 0.3s;
+}
+.Slide .Boxes .Slider figure .Boxxx .Images{
+    height: 40%;
+    width: 100%;
+    border-radius: 20px 20px 20px 20px;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+.Slide .Boxes .Slider figure .Boxxx .Images img{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+    transition: all 0.3s linear;
+}
+.Slide .Boxes .Slider figure .Boxxx:hover img{
+    transform: scale(1.1);
+}
+.Slide .Boxes .Slider figure .Boxxx .Images .Opacity{
+    height: 100%;
+    width: 100%;
+    background:linear-gradient( -45deg, rgba(6, 190, 244, 0.75) 0%, rgba(45, 112, 253, 0.6) 100% );
+    opacity: 0.8;
+    position: absolute;
+    display: none;
+    transition: all 0.5s linear;
+}
+.Slide .Boxes .Slider figure .Boxxx .Images i{
+    font-size: 45px;
+    color: white;
+}
+.Slide .Boxes .Slider figure .Boxxx:hover .Opacity{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles{
+    height: 60%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding:30px 20px 30px 20px;
+    align-items: center;
+    text-align: center;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles a{
+    font-size: 26px;
+    font-weight: 700;
+    color: rgba(9,59, 106, 0.9);
+    text-decoration: none;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles a:hover{
+    color: rgb(47, 177, 229);
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles p{
+    font-size: 17px;
+    color: #808080;
+    margin-top: 10px;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles .Butn{
+    height: 37.6px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles .Butn .Btnn:hover{
+    background-color:#175d9f;
+    transition: 0.3s;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles .Butn span{
+    height: 24.85px;
+    width: 110.85px;
+    background-color: #ffc107;
+    display: flex;
+    border-radius: 50px;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles .Butn span h1{
+    color: black;
+    font-size: 13px;
+}
+.Slide .Boxes .Slider figure .Boxxx .Titles .Butn span i{
+    color: black;
+    font-size: 13px;
+}
+
+.Slide .Boxes .Slider figure .Boxxx .Titles .Butn .Btnn{
+    width:96.04px;
+    height: 100%;
+    background-color: #093b6a;
+    border-radius: 5px;
+    color: white;
+    font-weight:550;
+    border: none;
+}
+/* -----------------Complete-Slide-Slider--------------- */
+.Attends{
+    height:1155px;
+    width: 100%;
+    background-color: #093b6a;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.Attends .White{
+    height: 342px;
+    width: 1320px;
+    background-color: #fcfcfd;
+    border-radius: 20px;
+    padding:0px 100px 0px 100px;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: space-evenly;
+}
+.Attends .White .Result{
+    height: 171px;
+    width: 272.5px;
+    display: flex;
+    align-items: center;
+}
+.Attends .White .Result .Numbers{
+    height: 51px;
+    width: 100%;
+    display: flex;
+}
+.Attends .White .Result .Numbers i{
+    font-size: 48px;
+    color:rgb(155, 175, 194);
+}
+.Attends .White .Result .Numbers .br{
+    height: 51px;
+    width: 80%;
+    display: block;
+    padding-left: 15px;
+}
+.Attends .White .Result .Numbers b{
+    font-size: 28px;
+    color: #365870;
+}
+.Attends .White .Result .Numbers p{
+    font-size: 13.5px;
+    color: #2e4b5e;
+    font-weight:600;
+    margin-top: 3px;
+}
+.Circle{
+    height: 630px;
+    width: 1320px;
+    display: flex;
+    overflow: hidden;
+    border-radius: 0px 20px 20px 0px;
+    position: relative;
+}
+.Circle .Two-imgs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 630px;
+    z-index: 1;
+    position: relative;
+}
+.Circle .Two-imgs .Circle-img{
+    height: 630px;
+    width: 630px;
+    position: absolute;
+}
+.Circle .Two-imgs #Gifff{
+    position: absolute;
+    cursor: pointer;
+}
+.Circle .Two-imgs .Gif{
+    height: 120px;
+}
+.Click-Video{
+    height: 775px;
+    width: 100%;
+    background-color: black;
+    opacity: 0.99;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 9999;
+}
+.Click-Video .Video{
+    height: 526px;
+    width:935.78px;
+    background-color: yellow;
+    display: flex;
+}
+.Click-Video .Video video{
+    height: 100%;
+    width: 100%;
+}
+.Circle .Shape{
+    height: 630px;
+    width: 1200px;
+    margin-left: 350px;
+    background-color:#c0f5f7;
+    position: absolute;
+    transform: skewX(-25deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Circle .Shape .Headingg{
+    height: 84.5%;
+    width: 660px;
+    transform: skew(25deg);
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+}
+.Circle .Shape .Headingg h3{
+    font-size: 24px;
+    color:#093b6a;
+}
+.Circle .Shape .Headingg #First-p{
+    font-size: 18px;
+    margin-top: 16px;
+    color: #444444;
+    line-height: 25px;
+
+}
+.Circle .Shape .Headingg i{
+    color: rgb(255, 144, 33);
+    margin-right: 10px;
+    font-size: 15px;
+}
+.Circle .Shape .Headingg li{
+    font-size: 15px;
+    margin-top: 20px;
+    color: #444444;
+}
+.Circle .Shape .Headingg #Second-p{
+    font-size: 18px;
+    margin-top: 24px;
+    color: #444444;
+    line-height: 25px;
+}
+.Circle .Shape .Headingg button{
+    height:57.6px;
+    width: 168.04px;
+    background-color: #093b6a;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-radius: 50px;
+    margin-top: 16px;
+}
+.Circle .Shape .Headingg button:hover{
+    background-color: #2c7ac4;
+    transition: all ease-in-out 0.2s;
+}
+/* -------------------------Complete Circle Box------------------------- */
+.Visit-box{
+    height: 286px;
+    width: 100%;
+    background-image: url(Visit.jpg);
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Visit-box .Material{
+    height: 170px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    row-gap: 17px;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 0px 100px 0px 100px;
+}
+.Visit-box .Material h3{
+    font-size: 28px;
+    font-weight: 800;
+}
+.Visit-box .Material p{
+    font-size: 18.5px;
+    line-height: 25px;
+}
+.Visit-box .Material button{
+    height: 43.2px;
+    width: 146.25px;
+    border: 2px solid white;
+    background-color: black;
+    border-radius: 50px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+.Visit-box .Material button:hover{
+    background-color: #daeff0;
+    border: none;
+    transition:all ease-in-out 0.5s;
+    color: black;
+}
+/* --------------------Complete Visit Box-------------- */
+.White-box-container{
+    height: 990px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #f8f9fa;
+    padding-top: 40px;
+}
+.White-box-container .White-box-title{
+    height: 108px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.White-box-container .White-box-title p{
+    color: #151515;
+    font-size: 36px;
+    font-weight: 700;
+}
+.White-box-container .White-box-title h2{
+    font-size: 14px;
+    color: #aaaaaa;
+    text-transform: uppercase;
+    margin-top: 8px;
+    font-weight: 400;
+}
+.White-box-container .White-boxes{
+    height: 780px;
+    width: 1320px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.White-box-container .White-boxes .White-box{
+    height: 340px;
+    width: 380px;
+    background-color: white;
+    border-radius: 15px 15px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    padding: 2px 20px 40px 20px;
+    text-align: center;
+    justify-content:center ;
+    align-items: center;
+    box-shadow: 0px 14px 22px -9px #bbcbd8;
+}
+.White-box-container .White-boxes .White-box i{
+    font-size: 55px;
+    color: #9db1c3;
+    margin-top: 15px;
+}
+.White-box-container .White-boxes .White-box a{
+    font-size: 24px;
+    color: #093b6ae6;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 40px;
+}
+.White-box-container .White-boxes .White-box a:hover{
+    color: #34a5e5;
+    transition: all ease-in-out 0.2s;
+}
+.White-box-container .White-boxes .White-box p{
+    font-size: 17px;
+    color: #808080;
+    margin-top: 10px;
+}
+.White-box-container .White-boxes .White-box button{
+    height: 37.6px;
+    width: 98px;
+    border-radius: 50px;
+    background-color: #093b6a;
+    color: white;
+    border: none;
+    font-size: 14px;
+    margin-top: 25px;
+}
+.White-box-container .White-boxes .White-box button:hover{
+    background-color: #1066b7;
+    transition: all ease-in-out 0.2s;
+    cursor: pointer;
+}
+/* ----------------------------Complete-White-Boxes---------------- */
+.Black-container{
+    height: 800px;
+    width: 100%;
+    background-color: black;
+    opacity: 0.9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Black-Mat{
+    height: 580px;
+    width: 1320px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.Black-container .Title-of-black{
+    width: 49%;
+    display: flex;
+    flex-direction: column;
+}
+.Black-container .Title-of-black h2{
+    font-size: 32px;
+    color: #f8f9fa;
+    font-weight: 400;
+    margin-top: 15px;
+}
+.Black-container .Title-of-black span{
+    font-size: 33px;
+    color: #c0f5f7;
+    font-family: Calibri Light;
+}
+.Black-container .Title-of-black p{
+    font-size: 19.5px;
+    color: white;
+    margin-top: 45px;
+    line-height: 26px;
+}
+.Black-container button{
+    height: 49.2px;
+    width: 159.89px;
+    background-color: white;
+    border-radius: 50px;
+    border: 2px solid #093b6a;
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.Black-container button:hover{
+    border: none;
+    cursor: pointer;
+    background-color: #093b6a;
+    color: white;
+    transition: all ease-in-out 0.2s;
+}
+.Black-container .Profile-of-people{
+    width: 48%;
+    display: flex;
+    position: relative;
+}
+.Black-container .Profile-of-people .Grident{
+    width: 299px;
+    height: 299px;
+    background: linear-gradient(120deg, #C0F5F7 50%, #093B6A 50%);
+    border-radius: 1rem;
+    margin-top: auto;
+}
+.Black-container .Profile-of-people .Picture{
+    height: 540px;
+    width: 540px;
+    border-radius: 1rem;
+    background-image: url(Profile-2.jpg);
+    background-size: cover;
+    position: absolute;
+    margin-left: 40px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 60px;
+    text-shadow: 2px 2px 4px #000;
+    font-weight: bold;
+}
+/* Complete Black Boxes-------------------- */
+.Blue-container{
+    height: 1000px;
+    width: 100%;
+    background-color: #093B6A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Blue-container .Up-container{
+    height: 890.8px;
+    width: 1320px;
+    display: block;
+}
+.Blue-container .Up-container .title{
+    height: 12%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+.Blue-container .Up-container .title h2{
+    font-size: 14px;
+    color: #aaaaaa;
+    font-weight: normal;
+}
+.Blue-container .Up-container .title p{
+    color: #c0f5f7;
+    font-weight: 700;
+    font-size: 36px;
+}
+.Blue-container .Up-container .Up-boxes{
+    height: 88%;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.Blue-container .Up-container .Up-boxes .Up-box{
+    height: 365px;
+    width: 300px;
+    background-color: white;
+    border: 1px solid #ebebeb;
+    display: flex;
+    flex-direction: column;
+    padding: 60px 20px 0px 20px;
+    align-items:center;
+    text-align: center;
+}
+.Blue-container .Up-container .Up-boxes .Up-box:hover{
+    transform: translateY(-10px);
+    transition: all ease-in-out 0.3s;
+}
+.Blue-container .Up-container .Up-boxes .Up-box i{
+    background-color: #daeff0;
+    border-radius: 2px;
+    color:#444444;
+    font-size: 33px;
+    width: 64px;
+    height: 64px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.Blue-container .Up-container .Up-boxes .Up-box a{
+    font-size: 24px;
+    color: #151515;
+    margin-top: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Blue-container .Up-container .Up-boxes .Up-box a:hover{
+    color: #daeff0;
+    transition: all ease-in-out 0.2s;
+}
+.Blue-container .Up-container .Up-boxes .Up-box p{
+    color: #444444;
+    font-size: 15px;
+    line-height: 24px;
+    margin-top: 15px;
+}
+/* -----------------------Complete Blue Conatiner------------------- */
+.Useful-container{
+    height: 1218px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+.Use-con{
+    height: 1130px;
+    width: 1320px;
+    display: flex;
+    flex-direction: column;
+   align-items: center;
+}
+.Use-title{
+    height: 94px;
+    width: 100%;
+    font-size: 36px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Use-boxes{
+    height: 1050px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.Use-boxes .Use-box{
+    height: 474.4px;
+    width: 300px;
+    background-color: white;
+    border-radius: 20px 20px 0px 0px;
+    display: block;
+    box-shadow: 0px 14px 22px -9px #bbcbd8;
+}
+.Use-boxes .Use-box .Images{
+    height: 199.2px;
+    width: 100%;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+.Use-boxes .Use-box .Images img{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+}
+.Use-boxes .Use-box:hover .Images img{
+    transform: scale(1.1);
+    transition:  all ease-in-out 0.3s;
+}
+.Use-boxes .Use-box .Images .Opacity{
+    height: 100%;
+    width: 100%;
+    background:linear-gradient( -45deg, rgba(6, 190, 244, 0.75) 0%, rgba(45, 112, 253, 0.6) 100% );
+    opacity: 0.8;
+    position: absolute;
+    display: none;
+}
+.Use-boxes .Use-box .Images .Opacity i{
+    font-size: 45px;
+    color: white;
+}
+.Use-boxes .Use-box:hover .Opacity{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+}
+.Use-boxes .Use-box .Title{
+   height: 275.2px;
+   width: 100%;
+   display: flex;
+   flex-direction: column;
+   padding: 2px 20px 20px 20px;
+   text-align: center;
+   justify-content: space-evenly;
+   align-items: center;
+}
+.Use-boxes .Use-box .Title a{
+    color: #093B6A;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Use-boxes .Use-box .Title a:hover{
+    color: #34a5e5;
+    transition: all ease-in-out 0.2s;
+}
+.Use-boxes .Use-box .Title p{
+    font-size: 18px;
+    color: #808080;
+}
+.Use-boxes .Use-box .Title button{
+    height: 37.6px;
+    width: 96.4px;
+    border: none;
+    border-radius: 50px;
+    background-color: #093B6A;
+    color:white;
+    font-size: 14px;
+    margin-top: 8px;
+}
+.Use-boxes .Use-box .Title button:hover{
+    background-color: #2c7ac4;
+    transition: all ease-in-out 0.2s;
+    cursor: pointer;
+}
+/* ------------Complete Use Box------------------ */
+
+.Id-slider{
+    height: 488px;
+    width: 100%;
+    background-image: url(Id-background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.Id-slider .Opacity{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    opacity: 0.7;
+    position: absolute;
+}
+.Id-slider .Slider{
+    width: 80%;
+    height: 328px;
+    z-index: 1;
+    overflow: hidden;
+}
+.Id-slider .Slider figure{
+    height: 100%;
+    width: 400%;
+    display: flex;
+    animation: Man 20s infinite ease-in-out;
+}
+.Id-slider .Slider figure .Id{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.Id-slider .Slider figure .Id img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 6px solid rgba(255, 255, 255, 0.15);
+}
+.Id-slider .Slider figure .Id h3{
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    margin-top: 6px;
+}
+.Id-slider .Slider figure .Id h4{
+    font-size: 14px;
+    color: #dddddd;
+    font-weight: normal;
+    margin-top: 5px;
+}
+.Id-slider .Slider figure .Id p{
+    font-size: 16px;
+    color: #eeeeee;
+    margin-top: 25px;
+    line-height: 25px;
+}
+.Id-slider .Slider figure .Id p i{
+    margin-right: 10px;
+    font-size: 20px;
+    color: #dddddd;
+    margin-top: 5px;
+}
+@keyframes Man {
+    25%{margin-left: -100%;}
+    50%{margin-left: -200%;}
+    75%{margin-left: -300%;}
+    100%{margin-left:0%;}
+}
+/* -------------Complete id-------------------- */
+
+.Video-container{
+    height: 628.09px;
+    width: 100%;
+    background-color:#f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Video-container .Videos{
+    height: 512.09px;
+    width: 1320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.Video-container .Videos .title{
+    height: 94px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-weight: bold;
+}
+.Video-container .Videos .Video{
+    height: 307.49px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+.Video-container .Videos .Video .Vid{
+    height: 100%;
+    width: 409.99px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+.Video-container .Videos .Video .Vid #Img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+}
+.Video-container .Videos .Video .Vid a{
+    position: absolute;
+    cursor: pointer;
+}
+.Video-container .Videos .Video .Vid a #Gif{
+    height: 130px;
+}
+.Video-container .Videos .btn{
+    height: 49.6px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.Video-container .Videos .btn button{
+    height: 100%;
+    width: 183.29px;
+    background-color: #093B6A;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 18px;
+    font-weight: 200;
+}
+.Video-container .Videos .btn button:hover{
+    background-color: #2c7ac4;
+    cursor: pointer;
+    transition: all ease-in-out 0.2s;
+}
+/* ------------------Compltet-Videos-------------------- */
+
+.Map-container{
+    height: 491px;
+    width: 100%;
+    display: flex;
+    padding-top: 60px;
+    justify-content: center;
+    align-items: center;
+}
+.Map-container .container{
+    height: 371px;
+    width: 1320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.Map-container h2{
+    height: 94px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-weight: bold;
+    font-size: 36px;
+}
+/* ------------Complete Map------------- */
+
+.Image-container{
+    height: 544.44px;
+    width: 100%;
+    display: flex;
+    margin-top: 30px;
+}
+.Image-container img{
+    width: 100%;
+    height: 100%;
+}
+/* ----------Complete image section----- */
+
+.Footer-container{
+    height: 330.8px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #151515;
+    border-bottom: 1px solid #222222;
+}
+.Footer-container .container{
+    height: 240px;
+    width: 1320px;
+    justify-content: space-evenly;
+    display: flex;
+}
+.Footer-container .container .Box{
+    height: 210px;
+    width: 189px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.Footer-container .container .Box li{
+    display: flex;
+    align-items: center;
+}
+.Footer-container .container .Box li a{
+    text-decoration: none;
+    font-size: 12.5px;
+    color: white;
+}
+.Footer-container .container .Box li a:hover{
+    color: #DAEFF0;
+    transition: all ease 0.3s;
+}
+.Footer-container .container .Box li i{
+    font-size: 8px;
+    margin-right: 7px;
+}
+.Footer-container .container .Logo-con{
+    width: 400px;
+    height: 240px;
+    display: block;
+    color: white;
+}
+.Footer-container .container .Logo-con div{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.Footer-container .container .Logo-con div img{
+    height: 100px;
+    width: 100px;
+}
+.Footer-container .container .Logo-con div h5{
+    font-size: 20px;
+    line-height: 20px;
+    font-weight: bold;
+}
+.Footer-container .container .Logo-con p{
+    font-size: 12.5px;
+}
+.Footer-container .container #Box-5 h4{
+    font-size: 16px;
+    font-weight: bold;
+}
+.Footer-container .container #Box-5 div{
+    width: 100%;
+    height: 34px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.Footer-container .container #Box-5 div div{
+    height: 34px;
+    width: 34px;
+    background-color: #292929;
+    border-radius:5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Footer-container .container #Box-5 div div:hover{
+    background-color:#DAEFF0;
+    transition: all ease-in-out 0.3s;
+    cursor: pointer;
+    color: #292929;
+}
+/*------------------Complete Footer-------------------------- */
+.Last-footer{
+    width: 100%;
+    height: 100px;
+    background-color: black;
+    border-top: 0.1px solid rgb(49, 46, 46);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 15px;
+}
+.Last-footer div{
+    height: 80.5px;
+    width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+    margin-left: auto;
+}
+.Last-footer div p{
+    font-size: 12.5px;
+}
+.Last-footer div span{
+    font-size: 11.5px;
+}
+.Last-footer div span a{
+    color: #DAEFF0;
+    text-decoration: none;
+}
+.Last-footer a{
+    margin-left: auto;
+}
+.Last-footer a button{
+    background: #DAEFF0;
+    color:rgb(61, 1, 61);
+    width: 40px;
+    height: 40px;
+    border-radius: 4px;
+    transition: all 0.4s ease-in-out;
+    border: none;
+    font-size: 15px;
+    /* position: fixed; */
+    z-index: 4;
+    cursor: pointer;
+}
+
+.Last-footer a button:hover{
+    background-color: #879595;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:1400px) {
+    .Container-of-slide .Mateial{
+        width: 1050px;
+    }
+    .Container-of-slide .Mateial .Images{
+        height: 650px;
+        width: 720px;
+    }
+    .Container-of-slide .Mateial .Title{
+        width: 400px;
+    }
+    .Container-of-slide .Mateial .Images .Pic{
+        height: 155.14px;
+        width: 213.33px;
+    }
+    .Container-of-slide .Mateial .Images #img-9{
+        height: 155.14px;
+        width: 170px;
+    }  
+    .Container-of-slide .Mateial .Title p{
+        text-align: justify;
+    }
+    .Cards-container{
+        height: 1500px;
+    }
+    .Cards-container .Cards{
+        width: 1100px;
+        height: 1180px;
+    }
+    .Cards-container .Cards .Card{
+        width: 250px;
+        height: 550px;
+    }
+    .Cards-container .Heading{
+        width: 1100px;
+    }
+    .Cards-container .Cards-button{
+        width: 1100px;
+    }
+    .Adver .Ads{
+        width: 180px;
+        padding: 48px 24px 15px 15px;
+    }
+    .Adver #Ads-2,.Adver #Ads-5{
+        width: 180px;
+    }
+    .Sec-container-slide{
+        height: 1073.4px;
+    }
+    .Sec-container-slide .Row{
+        height: 919.4px;
+        width: 1140px;
+    }
+    .Sec-container-slide .Row .Admisstion{
+        width: 760px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes{
+        height: 765px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box{
+        width: 223.33px;
+        height: 361.9px;
+    }
+    .Sec-container-slide .Row .Profile{
+        width: 380px;
+    }
+    .Sec-container-slide .Row .Profile .Pro{
+        width: 350px;
+    }
+    .Slide .Boxes{
+        width: 1110px;
+    }
+    .Slide .Boxes .Slider figure .Boxxx{
+        width: 248px;
+    }
+    .Slide .Boxes .Slider figure{
+        width: 170%;
+        animation: Slide-2 13s infinite;
+    }
+    @keyframes Slide-2 {
+       14.28%{margin-left: -260px;}
+       28.56%{margin-left: -530px;}
+       42.84%{margin-left:-800px ;}
+       57.12%{margin-left:0px;}
+       71.4%{margin-left:0px ;}
+       85.68%{margin-left:0px ;}
+       99.96%{margin-left:0px ;}
+    }
+    .Slide .Boxes .Slider figure #Box-2,.Slide .Boxes .Slider figure #Box-5{
+        height: 480px;
+    }
+    .Attends{
+        height: 1200px;
+    }
+    .Attends .White{
+        width: 1140px;
+        padding:0px 50px 0px 100px;
+    }
+    .Attends .White .Result{
+        width: 231.25px;
+    }
+    .Circle{
+        width: 1140px;
+        height: 680px;
+    }
+    .Circle .Shape{
+        height: 680px;
+    }
+    .Circle .Two-imgs{
+        width: 540px;
+    }
+    .Circle .Two-imgs .Circle-img{
+        width: 100%;
+        height: 540px;
+    }
+    .Visit-box .Material{
+        padding: 0px 80px 0px 80px;
+    }
+    .Circle .Shape .Headingg{
+        margin-left: -220px;
+        width: 540px;
+        height: 90%;
+    }
+    .White-box-container .White-boxes{
+        width: 1140px;
+    }
+    .White-box-container .White-boxes .White-box{
+        width: 350px;
+    }
+    .Black-container .Black-Mat{
+        width: 1140px;
+    }
+    .Black-container .Profile-of-people .Picture{
+        width: 450px;
+        height: 450px;
+        text-align: center;
+        margin-top: 5%;
+    }
+    .Blue-container{
+        height: 1100px;
+    }
+    .Blue-container .Up-container{
+        height: 1000px;
+        width: 1140px;
+    }
+    .Blue-container .Up-container .Up-boxes .Up-box{
+        height: 420px;
+        width: 255px;
+    }
+    .Useful-container{
+        height: 1206px;
+    }
+    .Useful-container .Use-con{
+        height: 1118px;
+        width: 1140px;
+    }
+    .Use-boxes{
+        height: 1072px;
+    }
+    .Use-boxes .Use-box{
+        height: 468.51px;
+        width: 255px;
+    }
+    .Video-container .Videos{
+        width: 1140px;
+        height: 467px;
+    }
+    .Video-container .Videos .Video{
+        height: 262px;
+    }
+    .Video-container .Videos .Video .Vid{
+        width: 350px;
+    }
+    .Map-container .container{
+        width: 1140px;
+    }
+    .Footer-container .container{
+        width: 1120px;
+    }
+    .Footer-container .container .Box{
+        width: 160px;
+        height: 240px;
+    }
+    .Footer-container .container .Logo-con {
+        width: 350px;
+    }
+}
+
+@media screen and (max-width:1200px) {
+    .Cards-container{
+        height: 1750px;
+    }
+    .Cards-container .Cards{
+        width: 900px;
+        height: 1500px;
+    }
+    .Cards-container .Heading{
+        width: 900px;
+    }
+    .Cards-container .Cards-button{
+        width: 900px;
+    }
+    .Cards-container .Cards .Card{
+        height: 680px;
+        width: 200.8px;
+    }
+    .Cards-container .Cards #Card-7 a{
+        font-size: 18px;
+    }
+    .Adver .Ads{
+        width: 145px;
+        height: 300px;
+    }
+    .Adver .Ads span{
+        font-size: 18px;
+    }
+    .Adver .Ads b{
+        font-size: 19px;
+    }
+    .Adver #Ads-2{
+        width: 145px;
+        height: 350px;
+    }
+    .Adver #Ads-5{
+        width: 145px;
+        height: 300px;
+    }
+    .Sec-container-slide{
+        height: 1169.9px;
+    }
+    .Sec-container-slide .Row{
+        width: 960px;
+        height: 1000px;
+    }
+    .Sec-container-slide .Row .Admisstion{
+        width: 640px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes{
+        height: 842.3px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box{
+        width: 183.33px;
+        height: 385.9px;
+    }
+    .Sec-container-slide .Row .Profile{
+        width: 320px;
+    }
+    .Sec-container-slide .Row .Profile .Pro img{
+        height:300px;
+    }
+    .Sec-container-slide .Row .Profile .Pro{
+        width: 290px;
+        height: 740.45px;
+    } 
+    .Slide .Boxes{
+        width: 960px;
+    }
+    .Slide .Boxes .Slider figure .Boxxx{
+        width: 280px;
+    }
+    .Slide .Boxes .Slider figure{
+        width: 230%;
+        animation: Slide-3 15s infinite;
+    }
+    @keyframes Slide-3 {
+       14.28%{margin-left: -310px;}
+       28.56%{margin-left: -630px;}
+       42.84%{margin-left:-935px ;}
+       57.12%{margin-left:-1255px ;}
+       71.4%{margin-left:-0px ;}
+       85.68%{margin-left:0px ;}
+       99.96%{margin-left:0px ;}
+    }
+    .Attends{
+        height: 1300px;
+    }
+    .Attends .White{
+        width: 960px;
+        padding: 0px 0px 0px 50px;
+    }
+    .Attends .White .Result{
+        width: 190px;
+    }
+    .Circle{
+        width: 960px;
+        height: 730px;
+    }
+    .Circle .Shape{
+        height: 730px;
+        justify-content: left;
+    }
+    .Circle .Shape .Headingg h3{
+        font-size: 18px;
+        margin-left: 20px;
+    }
+    .Circle .Shape .Headingg li{
+        font-size: 13px;
+    }
+    .Circle .Shape .Headingg #First-p,.Circle .Shape .Headingg #Second-p{
+        font-size: 16px;
+    }
+    .Circle .Two-imgs{
+        width: 450px;
+        height: 450px;
+    }
+    .Circle .Two-imgs .Circle-img{
+        width: 450px;
+        height: 450px;
+    }
+    .Circle .Shape .Headingg{
+        width: 450px;
+        margin-left: 135px;
+    }
+    .White-box-container .White-boxes{
+        width: 960px;
+    }
+    .White-box-container .White-boxes .White-box{
+        width: 290px;
+        padding-bottom: 30px;
+    }
+    .White-box-container .White-box-title h2{
+        text-align: center;
+    }
+    .Black-container{
+        height: 1002px;
+    }
+    .Black-container .Black-Mat{
+        height: 802px;
+        width: 960px;
+    }
+    .Black-container .Black-Mat .Title-of-black{
+        height:762px;
+    }
+    .Black-container .Black-Mat .Profile-of-people{
+        height: 470px;
+    }
+    .Black-container .Black-Mat .Profile-of-people .Picture{
+        height: 360px;
+        width: 360px;
+    }
+    .Blue-container{
+        height: 1250px;
+    }
+    .Blue-container .Up-container{
+        height: 1100px;
+        width: 960px;
+    }
+    .Blue-container .Up-container .title{
+        height: 8%;
+    }
+    .Blue-container .Up-container .Up-boxes{
+        height: 92%;
+    }
+    .Blue-container .Up-container .Up-boxes .Up-box{
+        width: 210px;
+        height: 470px;
+    }
+    .Visit-box{
+        height: 320px;
+    }
+    .Visit-box .Material{
+        height: 240px;
+    }
+    .Useful-container{
+        height: 1080px;
+    }
+    .Useful-container .Use-con{
+        height: 1000px;
+    }
+    .Use-boxes{
+        height: 906px;
+    }
+    .Use-boxes .Use-box{
+       width: 210px;
+       height: 415px;
+    }
+    .Useful-container .Use-con{
+        width: 920px;
+    }
+    .Use-boxes .Use-box .Images{
+        height: 139px;
+    }
+    .Use-boxes .Use-box .Title p{
+        font-size: 16px;
+    }
+    .Video-container{
+        height: 550px;
+    }
+    .Video-container .Videos{
+        height: 422.1px;
+        width: 960px;
+    }
+    .Video-container .Videos .Video .Vid{
+        height: 217.5px;
+        width: 290px;
+    }
+    .Map-container .container{
+        width: 920px;
+    }
+    .Image-container{
+        height: 414px;
+    }
+    .Footer-container{
+        height: 372px;
+    }
+    .Footer-container .container{
+        height: 282px;
+        width: 960px;
+    }
+    .Footer-container .container .Box{
+        width: 130px;
+        height: 282px;
+    }
+    .Footer-container .container #Box-5 div{
+        height: 80px;
+        justify-content: start;
+        gap: 5px;
+    }
+    
+}
+@media screen and (max-width:1165px) {
+    .Nav-div-1{
+        width: 200px;
+    }
+    .Container-of-slide .Mateial .Images .Pic{
+        height: 106.66px;
+        width: 146.66px;
+    }  
+    .Container-of-slide .Mateial .Images #img-9{
+        height: 106.66px;
+        width: 146.66px;
+    }
+    .Container-of-slide .Mateial .Images{
+        height: 520px;
+        width:520px ;
+    }
+    .Container-of-slide .Mateial .Title{
+        width: 430px;
+        height: 600px;
+    }
+    .Container-of-slide .Mateial{
+        width: 950px;
+        height: 600px;
+    }
+    .Container-of-slide{
+        height: 800px;
+    }
+    .Container-of-slide .Opacity{
+        height: 800px;
+    }
+    .Container-of-slide .Mateial .Images .Pic .abs h4{
+        font-size: 15px;
+    }
+    .Container-of-slide .Mateial .Images .Pic .abs{
+        justify-content: flex-start;
+    } 
+}
+@media screen and (max-width:995px) {
+    .Nav-div-1{
+        width: 311.9px;
+    }
+    .Nav-div-2{
+        display: none;
+    }
+    .Nav-div-3{
+        height: 42.5px;
+        width: 160px;
+        justify-content: space-evenly; 
+    }
+    #Toggle{
+        display: flex;
+    }
+    .Container-of-slide{
+        height: 1800px;
+    }
+    .Container-of-slide .Mateial{
+        width: 680px;
+        height: 1600px;
+        margin-left: 0px;
+        display: block;
+    }
+    .Container-of-slide .Mateial .Title{
+        width: 680px;
+        height: 500px;
+    }
+    .Container-of-slide .Mateial .Images{
+        width: 680px;
+        height: 1100px;
+        padding-top: 30px;
+    }
+    .Container-of-slide .Opacity{
+        height: 1800px;
+    }
+    .Container-of-slide .Mateial .Images .Pic{
+        height: 229.09px;
+        width: 315px;
+    }
+    .Container-of-slide .Mateial .Images .Pic img{
+        height: 100%;
+        width: 100%;
+    }
+    .Container-of-slide .Mateial .Images #img-9{
+        display: none;
+    }
+    .Container-of-slide .Mateial .Images .Pic .abs{
+        padding: 0px 0px 0px 20px;
+        height: 100%;
+        justify-content: center;
+    }
+    .Container-of-slide .Mateial .Images .Pic .abs h4{
+        font-size: 25px;
+    }
+    .Container-of-slide .Mateial .Images .Pic .abs .p{
+        font-size: 17px;
+    }
+    .Container-of-slide .Mateial .Images .Pic .abs i{
+        font-size: 28px;
+    }
+    .Cards-container{
+        height: 2250px;
+    }
+    .Cards-container .Cards{
+        height: 2100px;
+        width: 100%;
+        justify-content: center;
+        gap: 50px;
+    }
+    .Cards-container .Heading,.Cards-container .Cards-button{
+        width: 700px;
+    }
+    .Cards-container .Cards .Card{
+        height: 450px;
+        width: 300px;
+    }
+    .Cards-container .Cards .Card .Card-body{
+        height: 140px;
+    }
+    .Cards-container .Cards #Card-7 .Card-body a{
+        font-size: 17px;
+        line-height: 25px;
+    }
+    .Adver{
+        flex-wrap: wrap;
+        height: 750px;
+        padding: 50px 24px 50px 24px;
+    }
+    .Adver .Ads{
+        height: 279.6px;
+        width: 220.8px;
+        padding: 58px 24px 24px 24px;
+    }
+    .Adver #Ads-2{
+        height: 279.6px;
+        width: 220.8px;
+    }
+    .Adver #Ads-4,.Adver #Ads-5{
+        width: 340px;
+        height: 260px;
+    }
+    .Sec-container-slide{
+        height: 1150px;
+    }
+    .Sec-container-slide .Row{
+        width: 720px;
+        height: 950px;
+    }
+    .Sec-container-slide .Row .Admisstion{
+        width: 360px;
+        height:950px ;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes{
+        height: 800px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box{
+        width: 160px;
+        height: 250px;
+        padding: 10px 10px 30px 10px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box a{
+        font-size:18px ;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box p{
+        font-size: 13px;
+        line-height: 18px;
+        margin-top: 10px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box button{
+        margin-top: 10px;
+        font-size: 12px;
+        height: 30px;
+        width: 80px;
+    }
+    .Sec-container-slide .Row .Profile{
+        width: 360px;
+    }
+    .Sec-container-slide .Row .Profile .Pro{
+        height: 756.66px;
+        width: 330px;
+    }
+    .Sec-container-slide .Row .Profile .Pro img{
+        height: 374px;
+    }
+    .Slide .Boxes{
+        width: 700px;
+    }
+    .Slide .Boxes .Slider figure .Boxxx{
+        width: 315px;
+    }
+    .Slide .Boxes .Slider figure{
+        width: 350%;
+        animation: Slide-4 15s infinite;
+    }
+    @keyframes Slide-4 {
+        14.28%{margin-left: -50%;}
+        28.56%{margin-left: -100%;}
+        42.84%{margin-left:-150% ;}
+        57.12%{margin-left:-200% ;}
+        71.4%{margin-left:-250% ;}
+        85.68%{margin-left:0px ;}
+        99.96%{margin-left:0px ;}
+    }
+    .Attends .White{
+        height: 684px;
+        width: 720px;
+        padding: 0px 20px 0px 100px;
+    }
+    .Attends .White .Result{
+        width: 270px;
+    }
+    .Circle{
+        display: block;
+        width: 720px;
+        height: 1400px;
+        border-radius: 0px 20px 20px 20px;
+    }
+    .Circle .Two-imgs{
+        width: 664px;
+        height: 664px;
+    }
+    .Circle .Two-imgs .Circle-img{
+        height: 664px;
+        width: 664px;
+    }
+    .Circle .Shape{
+        margin-top: -700px;
+        height: 1550px;
+        margin-left: 100px;
+    }
+    .Circle .Shape .Headingg h3{
+        font-size: 25px;
+    }
+    .Circle .Shape .Headingg #First-p,.Circle .Shape .Headingg #Second-p{
+        font-size: 17px;
+    }
+    .Circle .Shape .Headingg li{
+        font-size: 14px;
+    }
+    .Attends{
+        height: 2300px;
+    }
+    .Circle .Shape .Headingg{
+        height: 650px;
+        margin-left: 150px;
+        margin-top: 500px;
+    }
+    .White-box-container{
+        height: 1120px;
+    }
+    .White-box-container .White-boxes{
+        height: 880px;
+        width: 720px;
+    }
+    .White-box-container .White-boxes .White-box{
+        height: 397.9px;
+        width: 210px;
+    }
+    .White-box-container .White-boxes .White-box p{
+        font-size: 15px;
+    }
+    .Black-container{
+        height: 1100px;
+    }
+    .Black-container .Black-Mat{
+        width: 720px;
+        height: 850px;
+    }
+    .Black-container .Black-Mat .Title-of-black{
+        height: 100%;
+        width: 46%;
+    }
+    .Black-container .Black-Mat .Profile-of-people .Picture{
+        height: 240px;
+        width: 240px;
+        margin-top: 58%;
+        margin-left: 30px;
+        padding: 0px 50px 50px 50px;
+    }
+    .Blue-container{
+        height: 1557px;
+    }
+    .Blue-container .Up-container{
+        width: 720px;
+        height: 1400px;
+    }
+    .Blue-container .Up-container .Up-boxes .Up-box{
+        height: 297.4px;
+        width: 323.08px;
+    }
+    .Useful-container{
+        height: 2545px;
+    }
+    .Useful-container .Use-con{
+        height: 2457px;
+        width: 720px;
+    }
+    .Use-boxes{
+        height: 2435.98px;
+    }
+    .Use-boxes #Use-box-4,.Use-boxes #Use-box-8{
+        height:644.35px;
+        width: 690px;
+    }
+    .Use-boxes #Use-box-4 .Images,.Use-boxes #Use-box-8 .Images{
+        height: 458.15px;
+    }
+    .Use-boxes #Use-box-4 .Title,.Use-boxes #Use-box-8 .Title{
+        height: 186.2px;
+    }
+    .Video-container{
+        height: 1867px;
+    }
+    .Video-container .Videos{
+        height: 1744px;
+        width: 720px;
+    }
+    .Video-container .Videos .Video{
+        height: 1540px;
+        flex-wrap: wrap;
+    }
+    .Video-container .Videos .Video .Vid{
+        height: 480px;
+        width: 640px;
+    }
+    .Map-container .container{
+        width: 720px;
+    }
+    .Image-container{
+        height: 361px;
+    }
+    .Footer-container{
+        height: 605.05px;
+    }
+    .Footer-container .container{
+        height: 514.25px;
+        width: 700px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+    .Footer-container .container .Box{
+        width: 330px;
+        height: 160px;
+    }
+    .Footer-container .container .Logo-con{
+        width: 330px;
+        height: 150px;
+    }
+    .Footer-container .container #Box-5{
+        height: 100px;
+    }
+    .Footer-container .container #Box-5 div{
+        height: 34px;
+    }
+}
+
+@media screen and (max-width:770px) {
+    .Icon{
+        display: none;
+    }
+    .Nav-div-3{
+        width: 35px;
+    }
+    .Container-of-slide{
+        height: 3700px;
+    }
+    .Container-of-slide .Mateial{
+        width: 550px;
+        height: 3400px;
+    }
+    .Container-of-slide .Mateial .Title .logos{
+        display: none;
+    }
+    .Container-of-slide .Mateial .Title{
+       width: 550px;
+    }
+    .Container-of-slide .Mateial .Images{
+        width: 550px;
+        height: 3000px;
+    }
+    .Container-of-slide .Opacity{
+        height: 3700px;
+    }
+    .Container-of-slide .Mateial .Images .Pic{
+        height: 320px;
+        width: 480px;
+        background-color: rgba(255, 255, 255, 0.1);
+        justify-content: center;
+    }
+    .Container-of-slide .Mateial .Images .Pic img{
+        width: 460px;
+    }
+    .Cards-container{
+        height: 4000px;
+    }
+    .Cards-container .Cards{
+        width: 510px;
+        height: 3800px;
+    }
+    .Cards-container .Heading,.Cards-container .Cards-button{
+        width: 510px;
+    }
+    .Cards-container .Cards .Card{
+        height: 420px;
+        width: 450px;
+    }
+    .Adver{
+        height: 980px;
+    }
+    .Adver #Ads-4{
+        width: 220.8px;
+        width: 279.6px;
+    }
+    .Adver .Ads{
+        width: 240px;
+    }
+    .Adver #Ads-2{
+        width: 240px;
+    }
+    .Adver #Ads-4{
+        width: 240px;
+        height: 280px;
+    }
+    .Adver #Ads-5{
+        width: 500px;
+    }
+    .Sec-container-slide{
+        height:3125.78px;
+    }
+    .Sec-container-slide .Row{
+        width: 510px;
+        height: 2971.78px;
+        display: block;
+    }
+    .Sec-container-slide .Row .Admisstion{
+        height:2063px;
+        width: 100%;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes{
+        height: 1889.4px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box{
+        width: 510px;
+        height: 290.9px;
+        padding: 10px 5px 20px 5px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box p{
+        font-size: 14px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box a{
+        font-size: 24px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box button{
+        font-size: 14px;
+        height: 37px;
+        width: 100px;
+    }
+    .Sec-container-slide .Row .Profile{
+        height: 908.78px;
+        width: 100%;
+    }
+    .Sec-container-slide .Row .Profile .Pro{
+        height: 876.78px;
+        width: 100%;
+    }
+    .Sec-container-slide .Row .Profile .Pro img{
+        height: 578.34px;
+    }
+    .Slide .Boxes{
+        width: 500px;
+    }
+    .Slide .Boxes .Slider figure .Boxxx{
+        width: 225px;
+    }
+    .Slide .Boxes .Slider figure .Boxxx .Titles a{
+        font-size: 22px;
+    }
+    .Slide .Boxes .Slider figure .Boxxx .Titles .Butn .Btnn{
+        width: 70px;
+        font-size: 12px;
+    }
+    .Slide .Boxes .Slider figure{
+        width: 350%;
+        animation: Slide-5 15s infinite;
+    }
+    @keyframes Slide-5 {
+        14.28%{margin-left: -50%;}
+        28.56%{margin-left: -100%;}
+        42.84%{margin-left:-150% ;}
+        57.12%{margin-left:-200% ;}
+        71.4%{margin-left:-250% ;}
+        85.68%{margin-left:0px ;}
+        99.96%{margin-left:0px ;}
+    }
+    .Attends .White{
+        height: 705px;
+        width: 540px;
+        padding: 0px 0px 0px 15px;
+    }
+    .Attends .White .Result{
+        width: 220px;
+    }
+    .Circle{
+        width: 540px;
+    }
+    .Circle .Two-imgs{
+        width: 510px;
+        height: 510px;
+    }
+    .Circle .Two-imgs .Circle-img{
+        height: 510px;
+        width: 510px;
+    }
+    .Circle .Shape .Headingg h3{
+        margin-left: 25px;
+    }
+    .Circle .Shape .Headingg #First-p,.Circle .Shape .Headingg #Second-p{
+        font-size: 15px;
+    }
+    .Circle .Shape .Headingg{
+        padding-left: 10px;
+    }
+    .Visit-box{
+        height: 374.8px;
+    }
+    .Visit-box .Material{
+        height: 254.2px;
+        padding: 0px 40px 0px 40px;
+    }
+    .Circle .Shape .Headingg{
+        margin-left: 125px;
+        margin-top: 800px;
+    }
+    .White-box-container{
+        height: 1782px;
+    }
+    .White-box-container .White-boxes{
+        height:1550px ;
+        width: 540px;
+    }
+    .White-box-container .White-boxes .White-box{
+        height: 394px;
+        width: 240px;
+    }
+    .White-box-container .White-boxes #White-box-3,.White-box-container .White-boxes #White-box-6{
+        width: 500px;
+        height: 298px;
+    }
+    .White-box-container .White-boxes #White-box-4{
+        height: 394px;
+        width: 240px;
+    }
+    .Black-container{
+        height: 1404px;
+    }
+    .Black-container .Black-Mat{
+        height: 1204px;
+        width: 560px;
+        flex-direction: column;
+    }
+    .Black-container .Black-Mat .Title-of-black{
+        width: 100%;
+        height: 654px;
+    }
+    .Black-container .Black-Mat .Profile-of-people{
+        width: 100%;
+    }
+    .Black-container .Black-Mat .Profile-of-people .Picture{
+        height: 420px;
+        width: 420px;
+        margin-top: 0px;
+    }
+    .Blue-container{
+        height: 2775px;
+    }
+    .Blue-container .Up-container{
+        height: 2655px;
+        width: 540px;
+    }
+    .Blue-container .Up-container .title{
+        height: 4%;
+    }
+    .Blue-container .Up-container .Up-boxes{
+        justify-content: left;
+        height: 96%;
+    }
+    .Blue-container .Up-container .Up-boxes .Up-box{
+        height: 300px;
+        width: 100%;
+    }
+    .Useful-container{
+        height: 2000px;
+    }
+    .Useful-container .Use-con{
+        height: 1900px;
+        width: 540px;
+    }
+    .Use-boxes{
+        height: 1830px;
+    }
+    .Use-boxes .Use-box{
+        width: 240px;
+    }
+    .Use-boxes .Use-box .Images{
+        height: 159.35px;
+    }
+    .Use-boxes .Use-box .Title{
+        height: 255px;
+    }
+    .Use-boxes #Use-box-4 ,.Use-boxes #Use-box-8{
+        width: 240px;
+        height:410px;
+    }
+    .Use-boxes #Use-box-4 .Images,.Use-boxes #Use-box-8 .Images{
+        height: 159.35px;
+    }
+    .Use-boxes #Use-box-4 .Title,.Use-boxes #Use-box-8 .Title{
+        height: 250px;
+    }
+    .Video-container{
+        height: 1600px;
+    }
+    .Video-container .Videos{
+        height: 1500px;
+        width: 540px;
+    }
+    .Video-container .Videos .Video{
+        height: 1300px;
+    }
+    .Video-container .Videos .Video .Vid{
+        height: 382px;
+        width: 510px;
+    }
+    .Map-container .container{
+        width: 540px;
+    }
+    .Image-container{
+        height: 274px;
+    }
+    .Footer-container{
+        height: 921.05px;
+    }
+    .Footer-container .container{
+        height: 830.25px;
+        width:540px;
+    }
+    .Footer-container .container .Box{
+        width: 100%;
+        height: 180px;
+        gap: 20px;
+    }
+    .Footer-container .container #Box-4{
+        height: 100px;
+    }
+    .Footer-container .container .Logo-con{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:570px){
+    .Container-of-slide .Mateial{
+        width: 100%;
+        height: 3500px;
+    }
+    .Container-of-slide .Mateial .Images{
+        width: 100%;
+    }
+    .Container-of-slide .Mateial .Title{
+        width: 100%;
+    }
+    .Container-of-slide .Mateial .Title b{
+        font-size: 25px;
+    }
+    .Container-of-slide .Mateial .Title span{
+        font-size: 30px;
+    }
+    .Container-of-slide .Mateial .Images .Pic{
+        width: 90%;
+    }
+    .Container-of-slide .Mateial .Images #img-9{
+        display: flex;
+        width: 250px;
+    }
+    .Cards-container{
+        height: 4000px;
+    }
+    .Cards-container .Cards{
+        width: 90%;
+        height: 3900px;
+    }
+    .Cards-container .Cards .Card{
+        width: 100%;
+    }
+    .Cards-container .Heading{
+        width: 100%;
+    }
+    .Cards-container .Cards-button{
+        width: 100%;
+    }
+    .Adver .Ads{
+        width:45%;
+    }
+    .Adver #Ads-2{
+        width: 47%;
+    }
+    .Adver #Ads-4{
+        width: 45%;
+    }
+    .Adver #Ads-5{
+        width: 94%;
+    }
+    .Adver{
+        padding: 50px 10px 50px 10px;
+    }
+    .Sec-container-slide{
+        height: 3152.25px;
+    }
+    .Sec-container-slide .Row{
+        width: 94%;
+    }
+    .Sec-container-slide .Row .Profile .Pro{
+        width: 93%;
+    }
+    .Slide .Boxes{
+        width: 80%;
+    }
+    .Slide .Boxes .Slider figure .Boxxx{
+        width: 14%;
+    }
+    .Slide .Boxes .Slider figure .Boxxx .Images{
+        height: 60%;
+    }
+    .Slide .Boxes .Slider figure .Boxxx .Title{
+        height: 40%;
+    }
+    .Slide .Boxes .Slider figure{
+        width: 700%;
+        animation: Slide-6 20s infinite;
+        margin-left: 0px;
+    }
+    @keyframes Slide-6 {
+        14.28%{margin-left: -100%;}
+        28.56%{margin-left: -200%;}
+        42.84%{margin-left:-300% ;}
+        57.12%{margin-left:-400% ;}
+        71.4%{margin-left:-500% ;}
+        85.68%{margin-left:-600% ;}
+        99.96%{margin-left:0px ;}
+    }
+    .Attends .White{
+        width: 95%;
+        overflow: hidden;
+    }
+    .Attends .White .Result{
+        width: 45%;
+    }
+    .Circle{
+        width: 100%;
+    }
+    .Circle .Two-imgs{
+        width: 100%;
+    }
+    .Circle .Two-imgs .Circle-img{
+        width: 90%;
+        height: 450px;
+    }
+    .Visit-box{
+        height: 500px;
+    }
+    .Visit-box .Material{
+        padding: 0px 20px 0px 20px;
+        height: 400px;
+    }
+    .Circle .Shape{
+        width: 170%;
+    }
+    .Circle .Shape .Headingg{
+        width: 57%;
+        margin-left: 90px;
+        padding-left: 50px;
+    }
+    .Circle .Shape .Headingg h3{
+        font-size: 22px;
+    }
+    .White-box-container .White-boxes{
+        width: 90%;
+    }
+    .White-box-container .White-boxes .White-box{
+        width: 45%;
+    }
+    .White-box-container .White-boxes #White-box-4,.White-box-container .White-boxes #White-box-5{
+        width: 45%;
+    }
+    .White-box-container .White-boxes #White-box-3,.White-box-container .White-boxes #White-box-6{
+        width: 90%;
+    }
+    .Black-container .Black-Mat{
+        width: 100%;
+    }
+    .Black-container .Black-Mat .Title-of-black{
+        padding: 0px 10px 0px 10px;
+        height: 65%;
+        overflow: hidden;
+        padding: 0px 20px 0px 20px;
+    }
+    .Black-container .Black-Mat .Profile-of-people{
+        height: 35%;
+        padding-left: 20px;
+    }
+    .Black-container .Black-Mat .Profile-of-people .Picture{
+        width: 75%;
+        margin-top: 5%;
+        height: 370px;
+    }
+    .Blue-container .Up-container{
+        width: 100%;
+    }
+    .Blue-container .Up-container .Up-boxes{
+        width: 100%;
+        justify-content: center;
+    }
+    .Blue-container .Up-container .title{
+        text-align: center;
+        overflow: hidden;
+    }
+    .Blue-container .Up-container .Up-boxes .Up-box{
+        width: 92%;
+        overflow: hidden;
+    }
+    .Useful-container .Use-con{
+        width: 95%;
+    }
+    .Use-boxes .Use-box{
+        width: 45%;
+       height: 420px;
+    }
+    .Use-boxes #Use-box-3,.Use-boxes #Use-box-4,.Use-boxes #Use-box-7,.Use-boxes #Use-box-8{
+        width: 45%;
+        height: 420px;  
+    }
+    .Id-slider .Slider{
+        height: auto;
+    }
+    .Video-container{
+        height: 1500px;
+    }
+    .Video-container .Videos{
+        width: 100%;
+        height: 1400px;
+    }
+    .Video-container .Videos .Video{
+        height: 1250px;
+    }
+    .Video-container .Videos .Video .Vid{
+        width: 90%;
+        height: 386px;
+    }
+    .Map-container .container{
+        width: 90%;
+    }
+    .Image-container{
+        height: 208px;
+    }
+    .Footer-container .container{
+        width: 100%;
+    }
+    .Footer-container .container .Box{
+        padding-left: 30px;
+    }
+    .Footer-container .container .Logo-con{
+        padding-left: 30px;
+    }
+}
+
+@media screen and (max-width:430px) {
+    .Nav-div-1{
+        width: 200px;
+    }    
+    .Container-of-slide .Mateial .Images{
+        height: 2500px;
+    }
+    .Container-of-slide{
+        height: 3300px;
+    }
+    .Container-of-slide .Opacity{
+        height: 3300px;
+    }
+    .Container-of-slide .Mateial{
+        height: 3000px;
+    }
+    .Container-of-slide .Mateial .Images .Pic{
+        height: 250px;
+    }
+    .Cards-container{
+        height: 4100px;
+    }
+    .Cards-container .Cards{
+        height: 3850px;
+    }
+    .Cards-container .Cards .Card .Card-body p{
+        font-size: 18px;
+    }
+    .Cards-container .Cards .Card .Card-body a{
+        font-size: 20px;
+    }
+    .Cards-container .Cards .Card{
+        height: 430px;
+    }
+    .Cards-container .Cards #Card-7{
+        height: 480px;
+    }
+    .Adver .Ads{
+        width: 90%;
+        height:240px;
+        padding-top: 40px;
+    }
+    .Adver #Ads-2{
+        width: 90%;
+        height: 260px;
+    }
+    .Adver #Ads-4{
+        width: 90%;
+        height: 240px;
+    }
+    .Adver #Ads-5{
+        width: 90%;
+        height: 240px;
+    }
+    .Adver{
+        height: 1500px;
+    }
+    .Sec-container-slide .Row .Admisstion .Boxes .Box a{
+        font-size: 20px;
+    }
+    .Attends .White .Result .Numbers i{
+        font-size: 40px;
+    }
+    .Attends .White .Result .Numbers .br b{
+        font-size: 20px;
+    }
+    .Attends .White .Result .Numbers .br p{
+        font-size: 11.5px;
+    }
+    .Circle .Two-imgs .Circle-img{
+        height: 350px;
+    }
+    .Visit-box{
+        height: 600px;
+    }
+    .Visit-box .Material{
+        height: 500px;
+    }
+    .Attends{
+        height: 2200px;
+    }
+    .Circle{
+        border-radius: 20px;
+        width: 95%;
+        height: 1300px;
+    }
+    .Circle .Shape{
+        transform: skew(0deg);
+        margin-left: 0px;
+    }
+    .Circle .Two-imgs{
+        height: 400px;
+    }
+    .Circle .Shape .Headingg{
+        height: 800px;
+        transform: skew(0deg);
+        margin-left: 5px;
+        padding: 0px;
+        margin-top: 750px;
+    }
+    .Circle .Two-imgs .Circle-img{
+        width: 350px;
+    }
+    .White-box-container{
+        height: 2350px;
+    }
+    .White-box-container .White-boxes{
+        height: 2100px;
+    }
+    .White-box-container .White-boxes .White-box,.White-box-container .White-boxes #White-box-4,.White-box-container .White-boxes #White-box-5{
+        width: 90%;
+        height: 310px;
+    }
+    .Black-container .Black-Mat .Title-of-black{
+        height: 75%;
+    }
+    .Black-container .Black-Mat .Profile-of-people{
+        height: 25%;
+        justify-content: center;
+        overflow: hidden;
+    }
+    .Black-container .Black-Mat .Profile-of-people .Picture{
+        height: 250px;
+        width: 250px;
+        margin-top: 6%;
+        margin-left: 5%;
+    }
+    .Slide .Title{
+        text-align: center;
+    }
+    .Useful-container{
+        height: 4042px;
+    }
+    .Useful-container .Use-con{
+        height: 3954px;
+        width: 100%;
+    }
+    .Use-boxes{
+        height: 100%;
+    }
+    .Use-boxes .Use-box{
+        width: 80%;
+        height: 442.16px;
+    }
+    .Use-boxes .Use-box .Images{
+        height: 207.96px;
+    }
+    .Use-boxes .Use-box .Title{
+        height: 234.2px;
+    }
+    .Use-boxes #Use-box-2{
+        height: 460px;
+    }
+    .Use-boxes #Use-box-5,.Use-boxes #Use-box-6{
+        height: 460px;
+    }
+    .Use-boxes #Use-box-4,.Use-boxes #Use-box-8, .Use-boxes #Use-box-7, .Use-boxes #Use-box-3{
+        width: 80%;
+    }
+    .Use-boxes #Use-box-4 .Images,.Use-boxes #Use-box-8 .Images, .Use-boxes #Use-box-7 .Images, .Use-boxes #Use-box-3 .Images{
+        height: 207.96px;
+    }
+    .Use-boxes #Use-box-4 .Title,.Use-boxes #Use-box-8 .Title, .Use-boxes #Use-box-7 .Title, .Use-boxes #Use-box-3 .Title{
+        height: 234.2px;
+    }
+    .White-box-container .White-box-title h2{
+        font-size: 13px;
+    }
+    .White-box-container .White-boxes .White-box i{
+        font-size: 40px;
+    }
+    .White-box-container .White-boxes .White-box a{
+        font-size: 20px;
+    }
+    .Id-slider{
+        height: 520px;
+    }
+    .Video-container{
+        height: 1100px;
+    }
+    .Video-container .Videos{
+        height: 950px;
+    }
+    .Video-container .Videos .Video{
+        height: 850px;
+    }
+    .Video-container .Videos .Video .Vid{
+        height: 250px;
+    }
+    .Image-container{
+        height: 157px;
+    }
+    .Footer-container .container .Box{
+        height: 190px;
+    }
+}
+@media screen and (max-width:370px) {
+    .Circle .Shape{
+        height: 1600px;
+    }
+    .Circle .Shape .Headingg{
+       margin-top: 700px;
+       height: 880px;
+    }
+    .Black-container .Black-Mat .Title-of-black h2{
+        font-size: 24px;
+    }
+    .Black-container .Black-Mat .Title-of-black span{
+        font-size: 23px;
+    }
+    .Black-container .Black-Mat .Title-of-black p{
+        font-size: 18px;
+    }
+    .Blue-container{
+        height: 3000px;
+    }
+    .Blue-container .Up-container{
+        height: 2800px;
+    }
+    .Blue-container .Up-container .Up-boxes .Up-box a{
+        font-size: 20px;
+    }
+    .Blue-container .Up-container .Up-boxes .Up-box p{
+        font-size: 14px;
+    }
+    .Blue-container .Up-container .Up-boxes #Up-box-4{
+        height: 350px;
+    }
+    .Id-slider{
+        height: 570px;
+    }
+
+}
